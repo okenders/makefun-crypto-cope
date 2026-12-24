@@ -1,1 +1,3 @@
-# makefun-crypto-cope
+[![make.fun](https://make.fun/badge/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1.svg)](https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1)
+[![rank](https://make.fun/badge/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1/okenders/makefun-crypto-cope/rank.svg)](https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1/okenders/makefun-crypto-cope/reward.svg)](https://make.fun/bounty/u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1)
